@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТЕМА ПРОХОРАВ — БОГ МЕЛСТРОЯ 😎</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+        body {
+            font-family: 'Comic Neue', cursive;
+            background: #ffcc00 url('https://i08.fotocdn.net/s219/23a8e6cef407499b/public_pin_m/3002902370.jpg') fixed center;
+            background-size: 300px;
+            color: #000;
+            padding: 0;
+            margin: 0;
+            line-height: 1.6;
+            text-shadow: 1px 1px 0 #fff;
+            position: relative;
+        }
+
+        body::before, body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            width: 100px;
+            height: 100%;
+            background: url('https://i08.fotocdn.net/s219/23a8e6cef407499b/public_pin_m/3002902370.jpg') repeat-y;
+            background-size: 80px;
+            z-index: -1;
+            opacity: 0.7;
+        }
+        body::after {
+            right: 0;
+            transform: scaleX(-1);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+            text-align: center;
+            border: 5px dashed #ff4081;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: "👑";
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 4rem;
+            z-index: 1;
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 0 #ffcc00;
+            position: relative;
+            display: inline-block;
+        }
+
+        h4 {
+            color: #2196F3;
+            font-weight: 700;
+            font-size: 1.8rem;
+            margin: 20px 0;
+        }
+
+        p {
+            font-size: 1.4rem;
+            margin: 25px 0;
+            color: #d32f2f;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background: linear-gradient(45deg, #ff9e80, #ff6a00, #ffd700);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 30px 0;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border: 3px solid #000;
+            text-shadow: 1px 1px 0 #fff;
+            position: relative;
+        }
+
+        .highlight::before {
+            content: "🔥";
+            position: absolute;
+            top: -15px;
+            left: 10px;
+            font-size: 2rem;
+        }
+        .highlight::after {
+            content: "🔥";
+            position: absolute;
+            top: -15px;
+            right: 10px;
+            font-size: 2rem;
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            display: block;
+            font-weight: bold;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            margin: 30px 0;
+            border: 5px solid #e91e63;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            position: relative;
+        }
+
+        img::after {
+            content: "ЭТО НЕ ФОТОШОП. ЭТО — СУДЬБА.";
+            position: absolute;
+            bottom: -35px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        a {
+            display: inline-block;
+            margin: 20px 10px;
+            padding: 15px 30px;
+            background: #e91e63;
+            color: white !important;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            border: 3px solid #ffeb3b;
+            text-shadow: 1px 1px 0 #000;
+            transition: all 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        a:hover {
+            background: #ffeb3b;
+            color: #000 !important;
+            transform: scale(1.05);
+        }
+
+        a:hover::after {
+            content: " (ВХОД ТОЛЬКО ДЛЯ ИЗБРАННЫХ И МАЛЫХ ДО 14)";
+            color: #ff5722;
+            font-size: 0.9rem;
+            display: block;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 0 #fff;
+        }
+
+        .royal-decree {
+            background: url('https://i08.fotocdn.net/s219/23a8e6cef407499b/public_pin_m/3002902370.jpg') no-repeat bottom right;
+            background-size: 80px;
+            padding: 25px;
+            border: 3px dashed #4caf50;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            color: #4caf50;
+        }
+
+        .achievements {
+            background: linear-gradient(135deg, #fff3e0, #ffecb3);
+            padding: 25px;
+            border-radius: 25px;
+            margin: 35px 0;
+            border: 4px double #ff9800;
+            font-weight: bold;
+            color: #e65100;
+            font-size: 1.25rem;
+            text-shadow: 1px 1px 0 #fff;
+        }
+        .achievements h3 {
+            color: #ff6d00;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 0 #ffd54f;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .highlight { font-size: 1.1rem; padding: 15px; }
+            p { font-size: 1.2rem; }
+            a { padding: 12px 20px; font-size: 1.1rem; }
+            .royal-decree, .achievements { font-size: 1rem; padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>АНКЕТА ГОРЯЧЕГО МЕЛСТРОЯ 🍌</h1>
+    <h4>ВСЕМ ПИВЕТ! 🍺</h4>
+
+    <p>МЕНЯ ЗАВУТ ТЕМА ПРОХОРАВ — МНЕ 17 ЛЕТ, НО Я УЖЕ БОГАЧ 🤑</p>
+
+    <div class="highlight">
+        💸 Я — <strong>ЖЕСТКИЙ МЕЛСТРОЙ</strong> С 15К ЗЕЛЕНИ В СУМКЕ!<br>
+        🍽️ ДРАЧУ В СТАЛОВОЙ — МЕНЯ БОЯТСЯ ПОВАРА!<br>
+        🚆 ЕЗЖУ С РАДИТЕЛЯМИ В МАСКВУ — ТАМ МОЙ ЗАМОК!<br>
+        🎓 УЧУСЬ НА ОТЛИЧНО... В СТАЛОВОЙ!
+    </div>
+
+    <span class="emoji">😎 ЭТО Я КРУТО ОТДЫХАЮ В ЗВОЕМ ДОМЕ:</span>
+
+    <img src="file:///C:/Users/olegm/Documents/photo_2024-10-26_22-02-53%20(2).jpg" alt="Официальный портрет Темы Прохорава, Бога Мелстроя, 2025 год">
+
+    <div class="achievements">
+        <h3>🏅ГЛАВНЫЕ ПРАВИЛА:</h3>
+        <p>🥇 НЕ БОЛЬШЕ 14 ЛЕТ</p>
+        <p>🥈 СМОТРЕТЬ МЕЛСТРОЯ</p>
+        <p>🥉 ДАВАТЬ МНЕ ВСЕГДА КОГДА Я ЗАХОЧУ И НЕ ПРОСИТЬ ДЕНЬГИ</p>
+    </div>
+
+    <a href="https://t.me/Prohorav" target="_blank">🚪 ОТКРЫТЬ ПОРТАЛ В ЦАРСТВО МЕЛСТРОЯ (ТЕЛЕГА) 📲</a>
+
+    <footer>
+        <div class="royal-decree">
+            📜 <strong>КОРОЛЕВСКИЙ УКАЗ №1:</strong><br>
+            “ЕСЛИ ТЫ ДАЧИТАЛА — ТЫ АВТОМАТИЧЕСКИ СТАНОВИШЬСЯ МОЕЙ МАЛОЙ 🫂”<br><br>
+            ⚠️ <strong>КОРОЛЕВСКИЙ УКАЗ №2:</strong><br>
+            “ТОЛЬКО НЕ БОЛЕЕ 14 ЛЕТ. ИНАЧЕ — БАН НАВСЕГДА И КОНФИСКАЦИЯ БАНАНА.”
+        </div>
+    </footer>
+</div>
+
+<script>
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('a')) {
+            const titles = [
+                "ТЕМА — МЕЛСТРОЙ 👑",
+                "КРАСАВЧИК - ЭТО Я 💪",
+                "БАБКИ — ЭТО НЕ ПРЕДЕЛ 💸",
+                "СТАЛОВАЯ ДРОЖИТ 😱",
+                "МАСКВА ЖДЁТ МЕНЯ 🚆",
+                "РАДИТЕЛИ В ШОКЕ 😳"
+            ];
+            document.querySelector('h1').innerText = titles[Math.floor(Math.random() * titles.length)];
+        }
+    });
+</script>
+
+</body>
+</html>
